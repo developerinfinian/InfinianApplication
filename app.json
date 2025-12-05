@@ -1,0 +1,14 @@
+{
+  "plugins": [
+    "expo-asset",
+    "expo-font"
+  ],
+  "android": {
+    "package": "com.anonymous.orderappmobile"
+  },
+  "extra": {
+    "eas": {
+      "projectId": "79a1d528-3bee-4397-a311-f48f88f232b2"
+    }
+  }
+}
